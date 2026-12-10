@@ -75,8 +75,8 @@ rust_library(
         "@sprawl_guard_crates__parking_lot-0.12.5//:parking_lot",
         "@sprawl_guard_crates__rayon-1.12.0//:rayon",
         "@sprawl_guard_crates__regex-1.13.1//:regex",
-        "@sprawl_guard_crates__serde-1.0.229//:serde",
-        "@sprawl_guard_crates__serde_json-1.0.154//:serde_json",
+        "@sprawl_guard_crates__serde-1.0.230//:serde",
+        "@sprawl_guard_crates__serde_json-1.0.157//:serde_json",
         "@sprawl_guard_crates__table_formatter-0.6.1//:table_formatter",
         "@sprawl_guard_crates__term_size-0.3.2//:term_size",
         "@sprawl_guard_crates__toml-0.9.12-spec-1.1.0//:toml",
@@ -140,7 +140,7 @@ cargo_build_script(
     deps = [
         "@sprawl_guard_crates__ignore-0.4.34//:ignore",
         "@sprawl_guard_crates__json5-0.4.1//:json5",
-        "@sprawl_guard_crates__serde_json-1.0.154//:serde_json",
+        "@sprawl_guard_crates__serde_json-1.0.157//:serde_json",
         "@sprawl_guard_crates__tera-1.20.1//:tera",
     ],
 )

@@ -19,8 +19,8 @@ nutype = "=0.8.0"
 proc-macro2 = { version = "=1.0.107", features = ["span-locations"] }
 rayon = "=1.12.0"
 schemars = "=1.2.3"
-serde = "=1.0.229"
-serde_json = "=1.0.154"
+serde = "=1.0.230"
+serde_json = "=1.0.157"
 syn = { version = "=3.0.9", features = ["full", "parsing"] }
 tempfile = "=3.27.0"
 thiserror = "=2.0.21"
